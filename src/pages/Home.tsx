@@ -139,7 +139,7 @@ export default function Home() {
               <div className="w-full h-full rounded-full border border-primary/20 flex items-center justify-center relative overflow-hidden group">
 
                 <img
-                  src="/KhuramImage.jpg"
+                  src="/KhuramImage.png"
                   alt="Khuram Shahzad"
                   className="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-500"
                 />
