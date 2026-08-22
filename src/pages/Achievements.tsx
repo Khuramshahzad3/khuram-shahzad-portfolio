@@ -18,7 +18,7 @@ export default function Achievements() {
       default:
         return <Award className="w-6 h-6 text-primary" />;
     }
-  };
+  }; 
 
   const itemVariants = {
     hidden: { scale: 0.95, opacity: 0 },
